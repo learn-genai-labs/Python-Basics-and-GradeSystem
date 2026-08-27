@@ -1,0 +1,73 @@
+Python Operators:
+	1. Arithmetic Operators: Addition, Subtraction, Division, Multiplication, Mod(Reminder), Floor division, Power
+	2. Comparison operator: ==, !=,>,<,>=,<=. Gives true or false
+	3. Logical operator: used to combine conditions - 
+		AND - if both the conditions satisfy then true
+		OR - If any one of the condition satisfy then true
+		NOT - reverses True to False; False to True	
+	4. Assignment Operator: used to give values to variables
+		= assigns
+		+= adds and assigns. 
+
+Python Data Type
+	There are different kinds of data like text, number, float, etc. These data are stored in a variable called data type
+	int - integer
+	float - Decimal number
+	str - string(text) -- String  to be given within "quotation"
+	bool - Boolean(True/False) - First letter should be capital letter
+	
+	Convert data types:
+	if a variable is assigned as a text but want to convert to integer, it is possible using int()
+
+Python - Lists, Sets, Tuple, Dictionary
+	How to store multiple value in the variable
+	These are called collections
+	List - [ ] - Anything inside Square brackets. Values inside this are ordered, changeable and can have duplicates.
+		     Stores multiple items in order.
+		     ex: fruits=["Apple", "Orange", "Banana"]
+		     Values are stored as index. Left to right - 0, 1, 2, .. and right to left - -1, -2, -3
+		     print(fruits[0]) prints "Apple".	
+		     Append function - to add new item in the list - variable.apend(). Ex: fruits.append("Mango")
+		     Change an item in the index. Ex: index 1 has "Orange". to have an item "Grapes" in index 1, assign "grapes" to index 		     1 like fruits[1]="grapes"
+	
+
+	Tuple - ( ) - Anything inside parenthesis brackets. Values inside this are ordered, not changeable and can have duplicates.
+		      ex: colors=("Red", "Orange", "Blue")
+			 colors[0]="White" - This will throw error because values cannot be changed in Tuple.
+
+	Set - { } - Anything inside curly braces. Values inside this are not in order, values can be changeable, cannot have 		   		    duplicates.
+		    ex: numbers{1, 2, 3, 3, 4, 4, 5}
+		    print(numbers) # duplicates are automatically removed
+		    New number can be added. numbers.add(6)
+		   
+	Dictionary - {key: value} - Values are ordered and are changeable but duplicates not allowed.
+		     stores data as key-value pairs.
+		     ex: student= {
+				  Name:"ABC",
+				  Age:30,
+				  City:"Delhi"}	
+		    A new key value pair can be added. Existing value can also be changed.
+		    Ex: student["age"]=35 ; student["grade"] = "A"
+
+Control Flow - Making decisions in program
+		if - Condition is true, run the IF block. End of if to have colon. Indentation to be followed
+		else - If condition is true  - run the IF block; otherwise run Else block. Coditions cannot be give, All codes will be executed 		       under Else block.End of else to have colon. Indentation to be followed
+		elif - to check many conditions one by one. End of elif to have colon. Indentation to be followed
+	
+
+Nested if statement - putting one if statement inside another if statement
+			Inner check runs only if outer condition is true
+			Each inner block needs indentation
+
+Python Loops - used to repeat a block of code. Python has 2 main loops. For and While
+		for- to repeat a code fixed number of time
+		ex: range(5) gives numbers 0,1,2,3,4 # range fives n-1
+		for i in range(5): # gives 0,1,2,3,4
+		for i in range(1,5): # gives 1,2,3,4
+		Lopping through a list - fruits = ["apple", "mango", "banana"]
+
+ 		While - code runs until the condition satisfies
+
+		break and continue:
+		break - stops the loop completely
+		continue - skips the current loop and moves to next
